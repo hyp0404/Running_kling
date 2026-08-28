@@ -7,7 +7,7 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import * as z from "zod/v4";
 
 const SERVICE_NAME = "smooth-mix-wan22-rh-only-mcp";
-const SERVICE_VERSION = "2.0.0";
+const SERVICE_VERSION = "2.0.1";
 const DEFAULT_WEBAPP_ID = "1979717870722650114";
 
 function intEnv(name, fallback) {
@@ -120,7 +120,7 @@ class RunningHubClient {
 
   async createTask(nodeInfoList, instanceType = config.instanceType) {
     const payload = {
-      webappId: Number(config.webappId),
+      webappId: String(config.webappId),
       apiKey: config.runningHubApiKey,
       nodeInfoList,
       instanceType
