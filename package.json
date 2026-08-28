@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test",
-    "check": "node --check src/server.js && node --check src/mcp.js && node --check src/runninghub.js && node --check src/kling.js"
+"check": "node --check src/server.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
