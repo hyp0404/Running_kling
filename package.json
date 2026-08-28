@@ -1,0 +1,22 @@
+{
+  "name": "kling-v3-runninghub-chatgpt-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ChatGPT MCP and REST adapter for RunningHub Kling V3 text-to-video",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/mcp.js && node --check src/runninghub.js && node --check src/kling.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "axios": "^1.8.4",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "zod": "^4.4.3"
+  }
+}
